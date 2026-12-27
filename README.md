@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I’m Finn.
 
-<!--
-**sfinneganx/sfinneganx** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build open-source tools and systems in Rust, with a focus on Linux, terminals and keyboard-first computing.
 
-Here are some ideas to get you started:
+## Projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **[Jupiter Mission](https://github.com/jupitermission)** — Libraries, tools and extensions for building applications.
+- **[Tenrin Linux](https://github.com/tenrinlinux)** — A Rust-first, keyboard-first and terminal-centred Linux computer system.
+
+## Currently building
+
+| Project | Purpose |
+| --- | --- |
+| [Gristle](https://github.com/jupitermission/gristle) | Terminal user interfaces |
+| [Rumble](https://github.com/jupitermission/rumble) | Native graphical interfaces and HUDs |
+| [Tenrin](https://github.com/tenrinlinux/tenrin-linux) | A Linux computer system that brings these tools together |
+
+Rust · Linux · Wayland · CLI · TUI · HUDs
