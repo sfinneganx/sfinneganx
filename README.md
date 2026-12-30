@@ -4,7 +4,7 @@ I build open-source tools and systems in Rust, with a focus on Linux, terminals 
 
 ## Projects
 
-- **[Jupiter Mission](https://github.com/jupitermission)** — Libraries, tools and extensions for building applications.
+- **[Jupiter Mission](https://github.com/jupitermission)** — Independent Rust libraries and software. Brawler is the modular toolkit: Bruiser, Brawl, Rumble and Blutto.
 - **Starfield DE** — A terminal-centred desktop environment in the [Jupiter Mission](https://github.com/jupitermission) organisation. The source is not public yet.
 - **[Tenrin Linux](https://github.com/tenrinlinux)** — An Arch-based Linux system. Development is frozen.
 
