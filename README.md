@@ -5,14 +5,16 @@ I build open-source tools and systems in Rust, with a focus on Linux, terminals 
 ## Projects
 
 - **[Jupiter Mission](https://github.com/jupitermission)** — Libraries, tools and extensions for building applications.
-- **[Tenrin Linux](https://github.com/tenrinlinux)** — A Rust-first, keyboard-first and terminal-centred Linux computer system.
+- **[Starfield DE](https://github.com/starfield-de)** — A terminal-centred desktop project under Jupiter Mission.
+- **[Tenrin Linux](https://github.com/tenrinlinux)** — Previous Arch-based system project; feature development frozen.
 
 ## Currently building
 
 | Project | Purpose |
 | --- | --- |
-| [Gristle](https://github.com/jupitermission/gristle) | Terminal user interfaces |
+| [Bruiser](https://github.com/jupitermission/bruiser) | Independent immediate-mode TUI library |
+| Brawl | Planned widgets and themes |
 | [Rumble](https://github.com/jupitermission/rumble) | Native graphical interfaces and HUDs |
-| [Tenrin](https://github.com/tenrinlinux/tenrin-linux) | A Linux computer system that brings these tools together |
+| [Starfield](https://github.com/starfield-de) | Terminal-centred desktop environment |
 
 Rust · Linux · Wayland · CLI · TUI · HUDs
