@@ -2,18 +2,25 @@
 
 I build open-source tools and systems in Rust, with a focus on Linux, terminals and keyboard-first computing.
 
-## Projects
+## [BrawlerTUI](https://github.com/brawlertui)
 
-- **[Jupiter Mission](https://github.com/jupitermission)** — Independent Rust libraries and software. Brawler is the modular toolkit: Bruiser, Brawl, Rumble and Blutto.
-- **[MoonPie](https://crates.io/crates/moonpie-de)** — A terminal-centred desktop environment for Wayland, part of Jupiter Mission. An experimental alpha is on crates.io.
-- **Ruckus** — A Wayland terminal emulator, part of Jupiter Mission. Early code, not public yet.
+**Your work. Your look.** A terminal-focused ecosystem in Rust: a toolkit of libraries, and companion applications that work without it. It was called Jupiter Mission until 31 December 2026.
 
-## Currently building
+| Project | What it is | Status |
+| --- | --- | --- |
+| [Bruiser](https://github.com/brawlertui/bruiser) | Independent immediate-mode terminal UI core | Unreleased |
+| [Brawl](https://github.com/brawlertui/brawl) | Widgets, components and themes built on Bruiser | Unreleased |
+| [Rumble](https://github.com/brawlertui/rumble) | Pixel graphics toolkit for Wayland | Early code |
+| Blutto | Framework for command-line tools | Planned |
+| [MoonPie](https://crates.io/crates/moonpie-de) | Terminal-centred Wayland desktop environment | Experimental alpha |
+| Ruckus | Wayland terminal emulator | Early code, not public yet |
 
-| Project | Purpose |
-| --- | --- |
-| [Bruiser](https://github.com/jupitermission/bruiser) | Independent immediate-mode TUI library |
-| [Rumble](https://github.com/jupitermission/rumble) | Pixel graphics toolkit for Wayland |
-| [MoonPie](https://crates.io/crates/moonpie-de) | Terminal-centred desktop environment |
+Interfaces can be quiet or loud: phosphor green, ember, neon, or rich and multicolour. The look belongs to whoever builds it.
 
-Rust · Linux · Wayland · CLI · TUI · HUDs
+Frater the turtle is the mascot. His motto is *Festina lente*: make haste slowly.
+
+## Personal projects
+
+- **Phospher** — A static site generator for terminal-inspired websites. It builds [stephenfinnegan.com](http://stephenfinnegan.com). Not public yet.
+
+Rust · Arch Linux · Hyprland · Wayland · CLI · TUI
