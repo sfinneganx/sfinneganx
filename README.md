@@ -8,7 +8,7 @@ I build open-source tools and systems in Rust, with a focus on Linux, terminals 
 
 | Project | What it is | Status |
 | --- | --- | --- |
-| [Bruiser](https://github.com/brawlertui/bruiser) | Independent immediate-mode terminal UI core | Unreleased |
+| [Bruiser](https://github.com/brawlertui/bruiser) | Independent immediate-mode terminal UI core | [0.1.0 on crates.io](https://crates.io/crates/brawlertui-bruiser) |
 | [Brawl](https://github.com/brawlertui/brawl) | Widgets, components and themes built on Bruiser | Unreleased |
 | [Rumble](https://github.com/brawlertui/rumble) | Pixel graphics toolkit for Wayland | Early code |
 | Blutto | Framework for command-line tools | Planned |
