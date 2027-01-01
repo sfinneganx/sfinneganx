@@ -1,6 +1,6 @@
 # Hi, I’m Finn.
 
-I build open-source tools and systems in Rust, with a focus on Linux, terminals and keyboard-first computing.
+I build independent, open-source software in Rust: terminal interfaces, keyboard-first tools and creative computing on Linux, with a fondness for retro design.
 
 ## [BrawlerTUI](https://github.com/brawlertui)
 
@@ -23,4 +23,4 @@ It is for colourful, expressive terminal interfaces that you can make your own. 
 
 - **Phospher** — A static site generator for terminal-inspired websites. It builds [stephenfinnegan.com](http://stephenfinnegan.com). Not public yet.
 
-Rust · Arch Linux · Hyprland · Wayland · CLI · TUI
+Rust · Linux · Wayland · Terminal interfaces · Creative computing
