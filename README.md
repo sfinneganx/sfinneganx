@@ -1,6 +1,6 @@
 # Hi, I’m Finn.
 
-I build independent, open-source software in Rust: terminal interfaces, keyboard-first tools and creative computing on Linux, with a fondness for retro design.
+I build independent, open-source software in Rust, with a focus on Linux, terminal interfaces, creative computing and retro-inspired design.
 
 ## [BrawlerTUI](https://github.com/brawlertui)
 
