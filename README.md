@@ -21,4 +21,8 @@ I build open-source Rust software for Linux, with a focus on terminal interfaces
 
 ## Personal projects
 
-**Phospher** is a static site generator for terminal-inspired websites. It builds [stephenfinnegan.com](http://stephenfinnegan.com). Not public yet.
+| Project | What it is | Status |
+| --- | --- | --- |
+| Binki Scanner | Keyboard-first Wi-Fi scanner for the terminal, built with Bruiser and Brawl | Working, not public yet |
+| Binki Monitor | Keyboard-first system monitor for the terminal, built with Bruiser and Brawl | Working, not public yet |
+| Phospher | Static site generator for terminal-inspired websites. It builds [stephenfinnegan.com](http://stephenfinnegan.com) | Working, not public yet |
