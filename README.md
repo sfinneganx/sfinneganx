@@ -1,26 +1,24 @@
-# Hi, I’m Finn.
+# Hi, I'm Finn.
 
-I build independent, open-source software in Rust, with a focus on Linux, terminal interfaces, creative computing and retro-inspired design.
+I build open-source Rust software for Linux, with a focus on terminal interfaces, creative computing and retro-inspired design.
 
 ## [BrawlerTUI](https://github.com/brawlertui)
 
-**Your work. Your look.** A terminal-focused ecosystem in Rust: a toolkit of libraries, and companion applications that work without it.
+**Your work. Your look.** Rust libraries for building colourful, expressive terminal apps, plus companion applications that work without them. The look belongs to whoever builds it.
+
+**New here?** Start with [**brawlertui**](https://github.com/brawlertui/brawlertui), the main library, and its [step-by-step tutorial](https://github.com/brawlertui/brawlertui/blob/main/docs/tutorial.md).
 
 | Project | What it is | Status |
 | --- | --- | --- |
-| [Bruiser](https://github.com/brawlertui/bruiser) | Independent immediate-mode terminal UI core | [0.1.1 on crates.io](https://crates.io/crates/brawlertui-bruiser) |
-| [Brawl](https://github.com/brawlertui/brawl) | Widgets, components and themes built on Bruiser | [0.1.1 on crates.io](https://crates.io/crates/brawlertui-brawl) |
-| [Rumble](https://github.com/brawlertui/rumble) | Pixel graphics toolkit for Wayland | Early code |
-| Blutto | Framework for command-line tools | Planned |
-| [MoonPie](https://crates.io/crates/moonpie-de) | Terminal-centred Wayland desktop environment | Experimental alpha |
+| [brawlertui](https://github.com/brawlertui/brawlertui) | The main library: Bruiser and Brawl together | [On crates.io](https://crates.io/crates/brawlertui) |
+| [Bruiser](https://github.com/brawlertui/brawlertui/tree/main/bruiser) | Terminal drawing and input | [On crates.io](https://crates.io/crates/brawlertui-bruiser) |
+| [Brawl](https://github.com/brawlertui/brawlertui/tree/main/brawl) | Widgets and themes | [On crates.io](https://crates.io/crates/brawlertui-brawl) |
+| [Rumble](https://github.com/brawlertui/rumble) | Pixel graphics for Wayland | Early code |
+| [MoonPie](https://crates.io/crates/moonpie-de) | Terminal-centred desktop environment | Experimental alpha |
 | Ruckus | Wayland terminal emulator | Early code, not public yet |
-
-It is for colourful, expressive terminal interfaces that you can make your own. The look belongs to whoever builds it.
 
 [Frater the turtle](https://github.com/brawlertui/.github/blob/main/docs/design/MASCOT.md) is the mascot. His motto is *Festina lente*: make haste slowly.
 
 ## Personal projects
 
-- **Phospher** — A static site generator for terminal-inspired websites. It builds [stephenfinnegan.com](http://stephenfinnegan.com). Not public yet.
-
-Rust · Linux · Wayland · Terminal interfaces · Creative computing
+**Phospher** is a static site generator for terminal-inspired websites. It builds [stephenfinnegan.com](http://stephenfinnegan.com). Not public yet.
